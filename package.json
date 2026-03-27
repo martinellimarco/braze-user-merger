@@ -1,0 +1,50 @@
+{
+  "name": "braze-user-merger",
+  "version": "1.0.0",
+  "description": "Bulk-merge duplicate Braze user profiles from a CSV.",
+  "author": "Marco Martinelli",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/martinellimarco/braze-user-merger.git"
+  },
+  "homepage": "https://github.com/martinellimarco/braze-user-merger",
+  "bugs": {
+    "url": "https://github.com/martinellimarco/braze-user-merger/issues"
+  },
+  "keywords": [
+    "braze",
+    "merge",
+    "users",
+    "cli",
+    "csv",
+    "bulk",
+    "deduplication",
+    "user-profiles"
+  ],
+  "bin": {
+    "braze-user-merger": "./dist/braze_user_merger.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/braze_user_merger.js",
+    "dev": "tsx src/braze_user_merger.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
